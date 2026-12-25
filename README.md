@@ -1,34 +1,75 @@
-## Patrick Jaso
+<img src="assets/signal.svg" width="100%" alt="Patrick Jaso — Software Engineer · Data Science &amp; ML Engineering">
 
-**Software Engineer · Data Science & ML Engineering**  
-[LinkedIn](https://www.linkedin.com/in/pjaso/) · Résumé available on request
+I build software for audio forensics and financial analysis. I like testing what happens to a model when the inputs change, from compressed speech to shifting markets.
 
-I started with Assembly, C and Java. Today I build software that helps teams test a model against real constraints, from compressed audio to incomplete financial data.
-
-I'm currently exploring whether satellite imagery can reveal changes in activity at Philippine cement plants.
+[LinkedIn](https://www.linkedin.com/in/pjaso/) &nbsp;·&nbsp; Résumé available on request
 
 ### Featured work
 
-**[Hearing Reality](https://github.com/Remigaraki/TwoStream-Audio-Forensics) · Undergraduate thesis**  
-I built the acoustic feature stream for our team's audio deepfake detector. At 16 kbps Opus, the combined model achieved a [2.38% equal error rate](https://github.com/Remigaraki/TwoStream-Audio-Forensics/blob/main/results/tables/table_eer.md), compared with 9.48% for the unaugmented RawNet2 baseline.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**NextHedge · Treasury Risk**  
-I worked on a team simulation of how exchange rate movements affect a company's foreign currency exposure. We used GARCH to model volatility and Poisson processes to generate synthetic exposures for stress testing.
+<img src="assets/audio.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;**[Hearing Reality](https://github.com/Remigaraki/TwoStream-Audio-Forensics)**
+
+I built the acoustic feature stream for our thesis on audio deepfakes. At 16 kbps Opus, our model achieved [**2.38% equal error rate**](https://github.com/Remigaraki/TwoStream-Audio-Forensics/blob/main/results/tables/table_eer.md) versus 9.48% for unaugmented RawNet2.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/nlp.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;**[Financial Sentiment NLP](https://github.com/CardinalisUnum/financial-sentiment-nlp-benchmark)**
+
+Our BERT classifier scored **0.838 macro-F1** on 970 held-out news sentences. We also tested GPT-2 and a GAN for financial text generation.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/vision.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;**[Philippine Traffic Detection](https://github.com/CardinalisUnum/PH-Traffic-YOLOv8-Detection)**
+
+We tested three YOLOv8 configurations on traffic footage we collected in Makati. The best reached **0.723 mAP@50** across three vehicle classes.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/ads.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;**[Amazon Ads Intelligence](https://github.com/CardinalisUnum/amazon-ads-analysis-first)**
+
+I built a reporting pipeline that checks AI commentary against campaign metrics before human review. The demo uses simulated data.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/risk.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;**NextHedge · Treasury Risk**
+
+Our team used **GARCH** to model exchange rate volatility and simulated currency exposures to test how a company might fare under stress.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/satellite.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;**[Philippine Cement Satellite Lab](https://github.com/CardinalisUnum/ph-cement-kiln-detection)**
+
+Can satellite images reveal a slowdown in cement production? I’m testing a **Landsat** temperature baseline at two Philippine plants.
+
+</td>
+</tr>
+</table>
 
 ### Languages and tools
 
-**Languages** Assembly · C · C++ · C# · Java · Kotlin · Python · R · SQL · JavaScript · TypeScript
-
-<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,kotlin,py,r,js,ts,html,css,react&perline=12&theme=light" height="31" alt="C, C++, C#, Java, Kotlin, Python, R, JavaScript, TypeScript, HTML, CSS and React">
-
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,postgres,mysql,sqlite,docker,linux,git&perline=8&theme=light" height="31" alt="PyTorch, scikit-learn, PostgreSQL, MySQL, SQLite, Docker, Linux and Git">
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,kotlin,py,r,js,ts,react&perline=10&theme=light" width="365" alt="C, C++, C#, Java, Kotlin, Python, R, JavaScript, TypeScript and React">
+<br>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,postgres,mysql,sqlite,docker,linux,git,html,css&perline=10&theme=light" width="365" alt="PyTorch, scikit-learn, PostgreSQL, MySQL, SQLite, Docker, Linux, Git, HTML and CSS">
 
 <details>
-<summary>More tools and frameworks</summary>
+<summary>Languages, libraries and frameworks</summary>
 
-- **Machine learning** · Hugging Face Transformers, YOLOv8, pandas, NumPy and Jupyter
-- **Data applications** · SQLAlchemy, Streamlit, pytest and Power Platform
-- **Web development** · HTML, CSS, React and TypeScript
+- **Languages** · Assembly, C, C++, C#, Java, Kotlin, Python, R, SQL, JavaScript and TypeScript
+- **Machine learning** · PyTorch, scikit-learn, Hugging Face Transformers, YOLOv8, pandas, NumPy and Jupyter
+- **Data and software** · PostgreSQL, MySQL, SQLite, SQLAlchemy, Streamlit, Docker, Linux, Git, pytest and Power Platform
+- **Web** · React, HTML and CSS
 
 </details>
 
@@ -37,16 +78,3 @@ I worked on a team simulation of how exchange rate movements affect a company's 
 - **Finalist** · KPMG Academic Innovation Challenge, 2025
 - **Community Development Membership Head** · Google Developer Student Clubs, 2025–2026
 - **Certifications** · IBM Data Science Methodology, IBM Enterprise Design Thinking Practitioner and Data Warehousing from the University of Colorado
-
-<details>
-<summary><strong>More projects and results</strong></summary>
-
-| Project | What we tested or built |
-| --- | --- |
-| [Financial Sentiment NLP](https://github.com/CardinalisUnum/financial-sentiment-nlp-benchmark) | Our BERT classifier achieved 0.838 macro-F1 on 970 held-out financial news sentences. |
-| [Amazon Advertising Intelligence](https://github.com/CardinalisUnum/amazon-ads-analysis-first) | A reporting pipeline checks AI commentary against campaign metrics and requires human approval. The demo uses simulated data. |
-| [Philippine Traffic Detection](https://github.com/CardinalisUnum/PH-Traffic-YOLOv8-Detection) | Our team compared three YOLOv8 configurations on Makati traffic footage. The best reached 0.723 mAP@50. |
-| [Supplier ESG Scoring](https://github.com/CardinalisUnum/supplier-esg-scoring) | Synthetic supplier surveys and audits show how reporting bias can affect procurement scores. |
-| [Philippine Cement Satellite Lab](https://github.com/CardinalisUnum/ph-cement-kiln-detection) | An early temperature baseline compares two cement plants with their surroundings using Landsat imagery. |
-
-</details>
