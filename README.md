@@ -1,4 +1,4 @@
-## Louis Patrick Jaso
+## Patrick Jaso
 
 **Software Engineer · Data Science & ML Engineering**  
 [LinkedIn](https://www.linkedin.com/in/pjaso/) · Résumé available on request
